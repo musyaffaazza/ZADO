@@ -1,0 +1,196 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #13dcdc;
+  color: #003333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+/* Form Input */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+form input, form button {
+  padding: 10px;
+  border: 1px solid #00cccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+form input {
+  flex: 1;
+  min-width: 120px;
+  background: #ffffff;
+  color: #003333;
+}
+
+form input::placeholder {
+  color: #009999;
+}
+
+form button {
+  background: #2961c2;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  border: none;
+}
+
+form button:hover {
+  background: #009999;
+}
+
+/* Filter Box */
+.filter-box {
+  background: #00ffff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #00cccc;
+}
+
+.filter-box h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #006666;
+}
+
+.filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #00cccc;
+  font-size: 14px;
+  background: #fff;
+  color: #003333;
+}
+
+#resetBtn {
+  background: #2961c2;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#resetBtn:hover {
+  background: #009999;
+  transform: scale(1.05);
+}
+
+/* To-Do List */
+#todoList {
+  list-style: none;
+  padding: 0;
+}
+
+#emptyMsg {
+  color: #009999;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+#todoList:not(:empty) + #emptyMsg {
+  display: none;
+}
+
+#todoList li {
+  background: #00ffff;
+  padding: 12px;
+  border: 1px solid #00cccc;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#todoList li span {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#todoList li small {
+  font-size: 12px;
+  color: #006666;
+}
+
+/* Buttons inside list */
+.delete-btn {
+  background: crimson;
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.delete-btn:hover {
+  background: darkred;
+}
+
+.status-btn {
+  background: #2961c2;
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  margin-right: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.status-btn:hover {
+  background: #009999;
+}
+
+/* Done Tasks */
+.done {
+  background: #e0ffff !important;
+  border-color: #00cccc;
+}
+.done strong {
+  text-decoration: line-through;
+  color: #009999;
+}
+
+/* Footer */
+footer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #006666;
+}
+

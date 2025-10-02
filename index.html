@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My To-Do List</h1>
+    </header>
+
+    <main>
+      <!-- Form Tambah Tugas -->
+      <section>
+        <form id="todoForm">
+          <input type="text" id="taskInput" placeholder="Enter your task..." required>
+          <input type="date" id="dateInput" required>
+          <button type="submit">Add Task</button>
+        </form>
+      </section>
+
+      <!-- Filter -->
+      <section class="filter-box">
+        <h2>Filter Tasks</h2>
+        <div class="filter">
+          <input type="text" id="filterInput" placeholder="Search by name...">
+          <input type="date" id="filterDate">
+          <button type="button" id="resetBtn">Reset</button>
+        </div>
+      </section>
+
+      <!-- Daftar Tugas -->
+      <section>
+        <ul id="todoList"></ul>
+        <p id="emptyMsg">No todos yet, Add  one above!</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Azza To-Do List. All rights reserved.</p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
